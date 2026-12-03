@@ -1,0 +1,12 @@
+pandas
+scikit-learn
+numpy
+spacy
+streamlit
+pyjanitor
+textblob 
+splink
+recordlinkage
+missingno
+great-expectations
+feature-engine
